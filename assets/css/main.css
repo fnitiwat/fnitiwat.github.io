@@ -3902,3 +3902,18 @@ a.tag:hover {
     color:(--color-text-sub) !important;
   }
   
+/* Nested lists: indent each level and hang wrapped lines under the text */
+.content ul,
+.content ol:not([type]) {
+  list-style-position: outside;
+  padding-left: 1.5rem;
+}
+.content li ul,
+.content li ol {
+  margin-top: 0.4rem;
+  margin-bottom: 0;
+  padding-left: 1.5rem;
+}
+.content li li:last-child {
+  padding-bottom: 0;
+}
