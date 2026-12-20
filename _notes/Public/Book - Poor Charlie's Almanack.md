@@ -1,5 +1,5 @@
 ---
-title: Book - Fluke
+title: Book - Poor Charlie's Almanack
 date: 2026-12-20
 feed: show
 ---
